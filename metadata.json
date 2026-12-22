@@ -1,0 +1,6 @@
+{
+  "name": "MeshLink",
+  "description": "Online and offline Android messenger with Bluetooth and Wi-Fi Direct encrypted peer-to-peer messaging, group chats, voice notes, calling, and real-time cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

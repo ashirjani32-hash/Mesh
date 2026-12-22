@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">MeshLink</string>
+    <string name="tagline">Online Cloud &amp; Offline SIM SMS Messenger</string>
+    <string name="sign_in_google">Continue with Google</string>
+    <string name="nav_chats">Chats</string>
+    <string name="nav_updates">Updates</string>
+    <string name="nav_sms">SIM SMS</string>
+    <string name="nav_calls">Calls</string>
+    <string name="nav_settings">Settings</string>
+    <string name="search_chats">Search chats or messages</string>
+    <string name="type_message">Message</string>
+    <string name="offline_banner_title">Offline • SIM SMS Active</string>
+    <string name="offline_banner_subtitle">Messages send over your SIM network at any distance</string>
+    <string name="send_via_sms">Send via SIM SMS</string>
+    <string name="e2e_notice">Messages are secured with device-held ECDH P-256 &amp; AES-256-GCM encryption.</string>
+</resources>
